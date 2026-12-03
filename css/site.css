@@ -782,3 +782,20 @@ h3 {
   color: var(--amber);
   font-weight: 600;
 }
+
+.hero-shot {
+  margin: 1.75rem 0 0;
+}
+
+.hero-shot .viewport {
+  max-width: 64rem;
+}
+
+.hero-shot figcaption {
+  font-family: var(--cond);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: var(--amber);
+  margin: 0.45rem 0 0;
+}
